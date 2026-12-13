@@ -1,0 +1,10 @@
+streamlit>=1.41,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn==1.8.0
+joblib>=1.4,<2
+requests>=2.32,<3
+Pillow>=10,<13
+torch>=2.2,<3
+transformers>=4.45,<5
+safetensors>=0.4,<1
